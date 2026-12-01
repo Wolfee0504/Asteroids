@@ -1,0 +1,10 @@
+{
+  "python.analysis.indexing": true,
+  "python.analysis.packageIndexDepths": [
+    {
+      "name": "pygame",
+      "depth": 3,
+      "includeAllSymbols": true
+    }
+  ]
+}
